@@ -6,7 +6,9 @@ El resumen ejecutivo (descripción, problema, solución y arquitectura) está en
 
 ## Video de demostración
 
-▶️ **VIDEO_PENDIENTE**
+[![Demostración de InvenTI en YouTube](https://img.youtube.com/vi/0tsbr6qIDh0/hqdefault.jpg)](https://youtu.be/0tsbr6qIDh0)
+
+▶️ **[Ver la demostración en YouTube](https://youtu.be/0tsbr6qIDh0)** (video no listado, unos 5 minutos)
 
 ## Tabla de contenidos
 
